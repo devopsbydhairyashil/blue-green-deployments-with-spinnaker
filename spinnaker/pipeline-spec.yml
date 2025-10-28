@@ -1,0 +1,12 @@
+# Example Spinnaker pipeline spec (simplified)
+application: demo
+name: Blue-Green Deployment Pipeline
+stages:
+  - type: bake
+    name: Bake AMI
+  - type: deploy
+    name: Deploy to Green
+  - type: manualJudgment
+    name: Manual Verification
+  - type: disableCluster
+    name: Shift Traffic
