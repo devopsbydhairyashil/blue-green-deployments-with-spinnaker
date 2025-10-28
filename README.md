@@ -19,7 +19,7 @@ Spinnaker requires a running Spinnaker control plane. This repo includes pipelin
 
 ---
 
-Connect with me on LinkedIn: https://www.linkedin.com/in/dhairyashil-bhosale
+Connect with me on LinkedIn: https://www.linkedin.com/in/dhairyashilclouddevops/
 
 
 ---
